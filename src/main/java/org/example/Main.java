@@ -7,6 +7,6 @@ public class Main {
         for (String s : out) {
             System.out.println(s.toString());
         }
-
+        CountUtils.count(src).forEach((k, v) -> System.out.println(k + " -> " + v));
     }
 }
